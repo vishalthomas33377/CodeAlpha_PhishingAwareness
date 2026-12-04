@@ -1,0 +1,15 @@
+# CodeAlpha_PhishingAwareness
+
+Task 2 of the CodeAlpha Cyber Security Internship: an interactive Phishing Awareness Training module.
+
+## What it covers
+- How to recognise phishing emails (clickable red-flag email example)
+- How to recognise fake websites (domain and lookalike tricks)
+- Social engineering tactics (urgency, authority, fear, greed, trust)
+- Best practices and what to do if you already clicked
+- Real-world examples (Google/Facebook invoice scam, Twitter 2020, Colonial Pipeline, UPI/KYC scams)
+- A 6-question interactive quiz with instant feedback
+
+## How to run
+Open `index.html` in any browser. No installation needed.
+Optional: enable GitHub Pages (Settings > Pages > main branch) to host it online.
