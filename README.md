@@ -16,3 +16,17 @@ Task 2 of the CodeAlpha Cyber Security Internship: an interactive Phishing Aware
 ## How to run
 Open `index.html` in any browser. No installation needed.
 Optional: enable GitHub Pages (Settings > Pages > main branch) to host it online.
+
+## Output (screenshots)
+
+**Home page**
+
+![Home page](screenshots/1-home.png)
+
+**Spot a fake email: all 7 red flags revealed**
+
+![Red flags](screenshots/2-red-flags.png)
+
+**Quiz with instant feedback and final score**
+
+![Quiz result](screenshots/3-quiz-result.png)
