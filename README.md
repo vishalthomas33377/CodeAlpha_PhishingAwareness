@@ -2,6 +2,9 @@
 
 Task 2 of the CodeAlpha Cyber Security Internship: an interactive Phishing Awareness Training module.
 
+## Live demo
+**[Open the Phishing Awareness Training module](https://vishalthomas33377.github.io/CodeAlpha_PhishingAwareness/)**
+
 ## What it covers
 - How to recognise phishing emails (clickable red-flag email example)
 - How to recognise fake websites (domain and lookalike tricks)
